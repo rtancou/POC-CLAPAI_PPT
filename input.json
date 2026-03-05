@@ -1,0 +1,72 @@
+{
+  "parsed_slides": [
+    {
+      "slide_number": 1,
+      "title": "Priorización de casos de uso de IA",
+      "body_text": [
+        "Enfoque en casos de uso de alto impacto y bajo esfuerzo",
+        "Mapeo de flujos de trabajo departamentales para integrar la IA de principio a fin"
+      ],
+      "notes": "Explicar la importancia de priorizar los casos de uso de IA que tengan mayor impacto y menor esfuerzo de implementación.\nDestacar cómo el mapeo de flujos de trabajo departamentales permite una integración más efectiva de la IA a lo largo de todo el proceso.",
+      "visual": "Imagen: matriz de impacto/esfuerzo",
+      "image_url": "",
+      "insert_image": false,
+      "layout": "title_text_image"
+    },
+    {
+      "slide_number": 2,
+      "title": "Identificar oportunidades de IA",
+      "body_text": [
+        "Analizar las partes del negocio que pueden beneficiarse de forma inmediata de la IA",
+        "Entender dónde la IA aporta valor"
+      ],
+      "notes": "Motivar a los participantes a explorar áreas específicas donde la IA pueda tener mayor impacto.\nEnfatizar la importancia de comprender las capacidades y limitaciones de la IA para aplicarla de forma efectiva.",
+      "visual": "Gráfico: beneficios de la IA (eficiencia, atención al cliente, etc.)",
+      "image_url": "",
+      "insert_image": false,
+      "layout": "title_text_image"
+    },
+    {
+      "slide_number": 3,
+      "title": "Enseñar casos de uso fundamentales",
+      "body_text": [
+        "Ayudar a los equipos a explorar los casos de uso fundamentales de IA",
+        "Empezar a desarrollar sus propios casos de uso"
+      ],
+      "notes": "Presentar los seis casos de uso primitivos: creación de contenido, automatización, investigación, codificación, análisis de datos e ideación/estrategia.\nMotivar a los participantes a pensar en cómo aplicar estos casos de uso en sus áreas de trabajo.",
+      "visual": "Iconos de los seis casos de uso",
+      "image_url": "",
+      "insert_image": false,
+      "layout": "title_text_image"
+    },
+    {
+      "slide_number": 4,
+      "title": "Priorizar y escalar",
+      "body_text": [
+        "Utilizar el marco de impacto/esfuerzo para identificar las oportunidades más prometedoras",
+        "Enfocar los esfuerzos en los casos de uso de alto impacto y bajo esfuerzo"
+      ],
+      "notes": "Explicar cómo el marco de impacto/esfuerzo ayuda a priorizar las iniciativas de IA.\nDestacar la importancia de centrarse en los casos de uso que puedan generar un mayor retorno con una menor inversión inicial.",
+      "visual": "Imagen: matriz de impacto/esfuerzo (prioridades)",
+      "image_url": "",
+      "insert_image": false,
+      "layout": "title_text_image"
+    },
+    {
+      "slide_number": 5,
+      "title": "Siguientes pasos",
+      "body_text": [
+        "Mapear los flujos de trabajo departamentales para integrar la IA de principio a fin",
+        "Promover el uso de la herramienta de priorización en toda la organización"
+      ],
+      "notes": "Animar a los participantes a pensar en cómo la IA puede integrarse a lo largo de todo un proceso de trabajo, no solo en tareas individuales.\nEnfatizar la importancia de compartir y aplicar el marco de priorización en todos los equipos.",
+      "visual": "Imagen: flujo de trabajo departamental con IA integrada",
+      "image_url": "",
+      "insert_image": false,
+      "layout": "title_text_image"
+    }
+  ],
+  "ppt_filepath": "",
+  "review_status": "",
+  "review_comments": ""
+}
